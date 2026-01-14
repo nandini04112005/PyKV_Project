@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PyKV Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>PyKV Key-Value Store</h1>
+
+    <div class="card">
+      <label>Key</label>
+      <input type="text" id="keyInput" placeholder="Enter key" />
+
+      <label>Value</label>
+      <input type="text" id="valueInput" placeholder="Enter value" />
+
+      <div class="buttons">
+        <button onclick="setValue()">SET</button>
+        <button onclick="getValue()">GET</button>
+        <button onclick="deleteValue()">DELETE</button>
+        <button onclick="getAll()">GET ALL</button>
+      </div>
+    </div>
+
+    <div class="output">
+      <h3>Output</h3>
+      <pre id="result"></pre>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

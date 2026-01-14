@@ -1,0 +1,15 @@
+SET name nani
+SET age 18
+SET language python
+SET city vijyawada
+SET state ap
+DELETE age
+DELETE language
+SET college srgec
+SET name nani
+SET festival sankranti
+DELETE festival
+SET age 18
+SET language python
+SET age 21
+DELETE age
